@@ -22,20 +22,24 @@
 
   <screenshots>
     <screenshot type="default">
-      <image>https://nmap.org/zenmap/images/zenmap-no-648x700.png</image>
-      <caption>Main view</caption>
+      <image>https://raw.githubusercontent.com/flathub/org.nmap.Zenmap/79153c348dadcf5b9bd4b510dda071d0227df9ae/nmap-output.png</image>
+      <caption>Nmap Output page</caption>
     </screenshot>
     <screenshot>
-      <image>https://nmap.org/zenmap/images/zenmap-hd-648x700.png</image>
-      <caption>Main view</caption>
+      <image>https://raw.githubusercontent.com/flathub/org.nmap.Zenmap/79153c348dadcf5b9bd4b510dda071d0227df9ae/ports-hosts.png</image>
+      <caption>Ports / Hosts page</caption>
     </screenshot>
     <screenshot>
-      <image>https://nmap.org/zenmap/images/zenmap-profeditor-534x527.png</image>
-      <caption>Main view</caption>
+      <image>https://raw.githubusercontent.com/flathub/org.nmap.Zenmap/79153c348dadcf5b9bd4b510dda071d0227df9ae/topology.png</image>
+      <caption>Topology page</caption>
     </screenshot>
     <screenshot>
-      <image>https://nmap.org/zenmap/images/zenmap-ph-648x700.png</image>
-      <caption>Main view</caption>
+      <image>https://raw.githubusercontent.com/flathub/org.nmap.Zenmap/79153c348dadcf5b9bd4b510dda071d0227df9ae/host-details.png</image>
+      <caption>Host Details page</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/flathub/org.nmap.Zenmap/79153c348dadcf5b9bd4b510dda071d0227df9ae/scans.png</image>
+      <caption>Scans page</caption>
     </screenshot>
   </screenshots>
 
