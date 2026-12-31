@@ -5,7 +5,7 @@
   <name>Zenmap</name>
   <summary>A cross-platform GUI for the Nmap Security Scanner</summary>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>GPL-2.0-only</project_license>
+  <project_license>LicenseRef-proprietary=https://svn.nmap.org/nmap/LICENSE</project_license>
 
   <developer_name>Gordon Lyon et al.</developer_name>
 
